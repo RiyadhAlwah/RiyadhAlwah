@@ -20,29 +20,27 @@
 
 ---
 
-## 👋 About Me
+## 👋 من أنا؟
 
-I'm **Abu Elias**, a software developer based in **Saudi Arabia**, focused on building practical automation systems and intelligent bots.
-
-I design and develop Telegram and WhatsApp bots, order-management systems, digital stores, admin dashboards, and AI-powered integrations — with clean architecture and real-world usability in mind.
+أنا **رياض علوه (Abu Elias)**، مطور برمجيات من السعودية، أبني بوتات تيليجرام وواتساب وأنظمة أتمتة وتكاملات ذكاء اصطناعي وربط APIs، وأنظمة طلبات ومتاجر رقمية ولوحات تحكم، بتجربة عربية بسيطة وأنظمة يمكن الاعتماد عليها.
 
 > **رسالتي:** أتمتة ذكية، تجربة مستخدم بسيطة، وأنظمة يمكن الاعتماد عليها.
 
 ---
 
-## 🚀 What I Build
+## 🚀 ماذا أبني؟
 
-- 🤖 **Telegram Bots** — sales systems, subscriptions, admin panels, and user management
-- 💬 **WhatsApp Bots** — multi-device automation and smart commands
-- 🧠 **AI Integrations** — connecting AI models to bots and business workflows
-- 🔌 **API Integration** — payments, wallets, notifications, and external services
-- ⚙️ **Automation** — scheduled tasks, data processing, and workflow automation
-- 🌐 **Web Development** — Laravel and FastAPI backends with modern interfaces
-- 📱 **Flutter Apps** — Arabic-first mobile experiences
+- 🤖 **بوتات تيليجرام** — أنظمة بيع واشتراكات ولوحات مشرف وإدارة مستخدمين
+- 💬 **بوتات واتساب** — أتمتة متعددة الأجهزة وأوامر ذكية
+- 🧠 **تكامل ذكاء اصطناعي** — ربط نماذج AI بالبوتات وسير العمل
+- 🔌 **ربط APIs** — مدفوعات ومحافظ وإشعارات وخدمات خارجية
+- ⚙️ **أتمتة** — مهام مجدولة ومعالجة بيانات
+- 🌐 **تطوير ويب** — Laravel وFastAPI
+- 📱 **تطبيقات Flutter** — تجارب عربية أولًا
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ تقنياتي وأدواتي
 
 <div align="center">
 
@@ -59,30 +57,25 @@ I design and develop Telegram and WhatsApp bots, order-management systems, digit
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-**Bot frameworks:** Telethon • Pyrogram • aiogram • Baileys
+**أطر البوتات:** Telethon • Pyrogram • aiogram • Baileys
 
 </div>
 
 ---
 
-## ⭐ Featured Projects
+## ⭐ مشاريعي المميزة
 
 ### 📱 [Abu Elias Routine App](https://github.com/RiyadhAlwah/abu-elias-routine-app)
-Arabic Flutter app for daily routines — tasks, prayers, adhkar, fitness, habits, reminders, and progress reports.
+تطبيق Flutter عربي للروتين اليومي: مهام وصلوات وأذكار ورياضة وعادات وتقارير.
 
 ### 🔌 [USDT/YER Broker API Docs](https://github.com/RiyadhAlwah/usdt-yer-broker-api-docs)
-Arabic API documentation for an automated USDT ↔ Yemeni Riyal broker bot: pricing, orders, wallets, withdrawals, and notifications.
+توثيق API عربي لبوت وسيط آلي لتداول USDT مقابل الريال اليمني: أسعار وطلبات ومحافظ وسحب وإشعارات.
 
 ---
 
-## 📊 GitHub Stats
+## 🎯 هدفي
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=RiyadhAlwah&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Abu Elias GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RiyadhAlwah&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
-
-</div>
+أنشر مشاريع ومحتوى عربيًا في الذكاء الاصطناعي وبوتات تيليجرام والأتمتة، وأبني أدوات عملية يستفيد منها المطورون وأصحاب المشاريع.
 
 ---
 
