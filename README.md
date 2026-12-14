@@ -67,10 +67,10 @@ I design and develop Telegram and WhatsApp bots, order-management systems, digit
 
 ## ⭐ Featured Projects
 
-### 📱 [Abu Elias Routine App](https://github.com/RiQdRiQd/abu-elias-routine-app)
+### 📱 [Abu Elias Routine App](https://github.com/RiyadhAlwah/abu-elias-routine-app)
 Arabic Flutter app for daily routines — tasks, prayers, adhkar, fitness, habits, reminders, and progress reports.
 
-### 🔌 [USDT/YER Broker API Docs](https://github.com/RiQdRiQd/usdt-yer-broker-api-docs)
+### 🔌 [USDT/YER Broker API Docs](https://github.com/RiyadhAlwah/usdt-yer-broker-api-docs)
 Arabic API documentation for an automated USDT ↔ Yemeni Riyal broker bot: pricing, orders, wallets, withdrawals, and notifications.
 
 ---
@@ -79,8 +79,8 @@ Arabic API documentation for an automated USDT ↔ Yemeni Riyal broker bot: pric
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=RiQdRiQd&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Abu Elias GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RiQdRiQd&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=RiyadhAlwah&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Abu Elias GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RiyadhAlwah&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
 
 </div>
 
@@ -88,7 +88,7 @@ Arabic API documentation for an automated USDT ↔ Yemeni Riyal broker bot: pric
 
 ## 🔗 Find Me Everywhere | حساباتي الرسمية
 
-- **GitHub:** https://github.com/RiQdRiQd
+- **GitHub:** https://github.com/RiyadhAlwah
 - **Telegram:** https://t.me/D_Y_4l
 - **Instagram:** https://instagram.com/ld_y_4
 - **Website:** https://sjad-store.com
