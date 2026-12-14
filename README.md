@@ -4,7 +4,7 @@
 
 <img src="assets/abu-elias-logo.svg" alt="AE Logo" width="140" />
 
-# Abu Elias | أبو إلياس
+# Abu Elias | أبو إلياس | رياض علوه
 
 ### Software Developer & Telegram Bot Developer
 
@@ -83,6 +83,17 @@ Arabic API documentation for an automated USDT ↔ Yemeni Riyal broker bot: pric
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RiQdRiQd&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
 
 </div>
+
+---
+
+## 🔗 Find Me Everywhere | حساباتي الرسمية
+
+- **GitHub:** https://github.com/RiQdRiQd
+- **Telegram:** https://t.me/D_Y_4l
+- **Instagram:** https://instagram.com/ld_y_4
+- **Website:** https://sjad-store.com
+
+رياض علوه — Abu Elias — مطور برمجيات وبوتات تيليجرام من السعودية، متخصص في Python والذكاء الاصطناعي والأتمتة وتكامل APIs.
 
 ---
 
