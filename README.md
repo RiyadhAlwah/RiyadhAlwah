@@ -4,15 +4,14 @@
 
 <img src="assets/abu-elias-logo.svg" alt="AE Logo" width="140" />
 
-# Abu Elias | أبو إلياس | رياض علوه
+# 𝔸𝕓𝕦 𝔼𝕝𝕚𝕒𝕤 | رياض علوه
 
-### Software Developer & Telegram Bot Developer
+**Riyadh Alwah (رياض علوه) — Yemeni Software Developer**
 
 **Python • Telegram Bots • Artificial Intelligence • API Integration • Automation**
 
 أبني بوتات وأنظمة ذكية تحوّل الأفكار إلى منتجات تعمل فعلًا.
 
-[![Website](https://img.shields.io/badge/Website-sjad--store.com-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sjad-store.com)
 [![Telegram](https://img.shields.io/badge/Telegram-D__Y__4l-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/D_Y_4l)
 [![Instagram](https://img.shields.io/badge/Instagram-ld__y__4-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/ld_y_4)
 [![Facebook](https://img.shields.io/badge/Facebook-DY4II-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/DY4II)
@@ -22,27 +21,27 @@
 
 ---
 
-## 👋 من أنا؟
+## 👋 About Me
 
-أنا **رياض علوه (Abu Elias)**، مطور برمجيات من السعودية، أبني بوتات تيليجرام وواتساب وأنظمة أتمتة وتكاملات ذكاء اصطناعي وربط APIs، وأنظمة طلبات ومتاجر رقمية ولوحات تحكم، بتجربة عربية بسيطة وأنظمة يمكن الاعتماد عليها.
+I'm **Riyadh Alwah (رياض علوه)**, known as **𝔸𝕓𝕦 𝔼𝕝𝕚𝕒𝕤**, a Yemeni software developer building Telegram and WhatsApp bots, AI integrations, API-connected systems, automation tools, and backend web applications.
 
-> **رسالتي:** أتمتة ذكية، تجربة مستخدم بسيطة، وأنظمة يمكن الاعتماد عليها.
-
----
-
-## 🚀 ماذا أبني؟
-
-- 🤖 **بوتات تيليجرام** — أنظمة بيع واشتراكات ولوحات مشرف وإدارة مستخدمين
-- 💬 **بوتات واتساب** — أتمتة متعددة الأجهزة وأوامر ذكية
-- 🧠 **تكامل ذكاء اصطناعي** — ربط نماذج AI بالبوتات وسير العمل
-- 🔌 **ربط APIs** — مدفوعات ومحافظ وإشعارات وخدمات خارجية
-- ⚙️ **أتمتة** — مهام مجدولة ومعالجة بيانات
-- 🌐 **تطوير ويب** — Laravel وFastAPI
-- 📱 **تطبيقات Flutter** — تجارب عربية أولًا
+مطور برمجيات يمني أبني بوتات وأنظمة ذكية تحوّل الأفكار إلى منتجات تعمل فعلًا.
 
 ---
 
-## 🛠️ تقنياتي وأدواتي
+## 🚀 What I Build
+
+- 🤖 **Telegram Bots** — sales systems, subscriptions, admin panels, and user management
+- 💬 **WhatsApp Bots** — multi-device automation and smart commands
+- 🧠 **Artificial Intelligence (AI)** — connecting AI models to bots and business workflows
+- 🔌 **API Integration** — payments, wallets, notifications, and external services
+- ⚙️ **Automation** — scheduled tasks, data processing, and workflow automation
+- 🖥️ **Backend Development** — APIs and server-side systems with FastAPI and Laravel
+- 🌐 **Web Applications** — practical web tools and dashboards
+
+---
+
+## 🛠️ Tech Stack
 
 <div align="center">
 
@@ -59,25 +58,25 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-**أطر البوتات:** Telethon • Pyrogram • aiogram • Baileys
+**Bot frameworks:** Telethon • Pyrogram • aiogram • Baileys
 
 </div>
 
 ---
 
-## ⭐ مشاريعي المميزة
+## ⭐ Featured Projects
 
 ### 📱 [Abu Elias Routine App](https://github.com/RiyadhAlwah/abu-elias-routine-app)
-تطبيق Flutter عربي للروتين اليومي: مهام وصلوات وأذكار ورياضة وعادات وتقارير.
+Arabic Flutter app for daily routines — tasks, prayers, adhkar, fitness, habits, and reports.
 
 ### 🔌 [USDT/YER Broker API Docs](https://github.com/RiyadhAlwah/usdt-yer-broker-api-docs)
-توثيق API عربي لبوت وسيط آلي لتداول USDT مقابل الريال اليمني: أسعار وطلبات ومحافظ وسحب وإشعارات.
+Arabic API documentation for an automated USDT ↔ Yemeni Riyal broker bot: pricing, orders, wallets, withdrawals, and notifications.
 
 ---
 
-## 🎯 هدفي
+## 🎯 My Goal
 
-أنشر مشاريع ومحتوى عربيًا في الذكاء الاصطناعي وبوتات تيليجرام والأتمتة، وأبني أدوات عملية يستفيد منها المطورون وأصحاب المشاريع.
+I share Arabic content and projects about AI, Telegram bots, and automation, and build practical tools for developers and business owners.
 
 ---
 
@@ -88,9 +87,8 @@
 - **Instagram:** https://instagram.com/ld_y_4
 - **Facebook:** https://facebook.com/DY4II
 - **WhatsApp:** https://wa.me/967783435247
-- **Website:** https://sjad-store.com
 
-رياض علوه — Abu Elias — مطور برمجيات وبوتات تيليجرام من السعودية، متخصص في Python والذكاء الاصطناعي والأتمتة وتكامل APIs.
+Riyadh Alwah (رياض علوه) — 𝔸𝕓𝕦 𝔼𝕝𝕚𝕒𝕤 — Yemeni software developer specializing in Python, Telegram bots, AI, and API integration.
 
 ---
 
@@ -100,6 +98,6 @@
 
 ### Let's build something intelligent together 🤝
 
-**Abu Elias — أبو إلياس** • Saudi Arabia • [sjad-store.com](https://sjad-store.com)
+**𝔸𝕓𝕦 𝔼𝕝𝕚𝕒𝕤 — Riyadh Alwah (رياض علوه)** • Yemen
 
 </div>
