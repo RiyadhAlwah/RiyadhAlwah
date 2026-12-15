@@ -12,6 +12,7 @@
 
 أبني بوتات وأنظمة ذكية تحوّل الأفكار إلى منتجات تعمل فعلًا.
 
+[![Website](https://img.shields.io/badge/Website-riyadhalwah.github.io-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://riyadhalwah.github.io)
 [![Telegram](https://img.shields.io/badge/Telegram-D__Y__4l-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/D_Y_4l)
 [![Instagram](https://img.shields.io/badge/Instagram-ld__y__4-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/ld_y_4)
 [![Facebook](https://img.shields.io/badge/Facebook-DY4II-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/DY4II)
@@ -83,6 +84,7 @@ I share Arabic content and projects about AI, Telegram bots, and automation, and
 ## 🔗 Find Me Everywhere | حساباتي الرسمية
 
 - **GitHub:** https://github.com/RiyadhAlwah
+- 🌐 **Website:** https://riyadhalwah.github.io
 - **Telegram:** https://t.me/D_Y_4l
 - **Instagram:** https://instagram.com/ld_y_4
 - **Facebook:** https://facebook.com/DY4II
