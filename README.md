@@ -13,11 +13,9 @@
 أبني بوتات وأنظمة ذكية تحوّل الأفكار إلى منتجات تعمل فعلًا.
 
 [![Website](https://img.shields.io/badge/Website-riyadhalwah.github.io-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://riyadhalwah.github.io)
-[![Telegram](https://img.shields.io/badge/Telegram-D__Y__4l-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/D_Y_4l)
+[![Telegram Channel](https://img.shields.io/badge/Telegram_Channel-D__Y__4l-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/D_Y_4l)
 [![Instagram](https://img.shields.io/badge/Instagram-ld__y__4-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/ld_y_4)
 [![Facebook](https://img.shields.io/badge/Facebook-DY4II-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/DY4II)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/967783435247)
-
 </div>
 
 ---
@@ -85,12 +83,11 @@ I share Arabic content and projects about AI, Telegram bots, and automation, and
 
 - **GitHub:** https://github.com/RiyadhAlwah
 - 🌐 **Website:** https://riyadhalwah.github.io
-- **Telegram:** https://t.me/D_Y_4l
+- **Telegram Channel:** https://t.me/D_Y_4l
 - **Instagram:** https://instagram.com/ld_y_4
 - **Facebook:** https://facebook.com/DY4II
 - **YouTube:** https://www.youtube.com/@RiyadhAlwah
 - **LinkedIn:** https://www.linkedin.com/in/riyadh-alwah-22b35a457/
-- **WhatsApp:** https://wa.me/967783435247
 
 Riyadh Alwah (رياض علوه) — 𝔸𝕓𝕦 𝔼𝕝𝕚𝕒𝕤 — Yemeni software developer specializing in Python, Telegram bots, AI, and API integration.
 
