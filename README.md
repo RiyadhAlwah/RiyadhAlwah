@@ -89,6 +89,7 @@ I share Arabic content and projects about AI, Telegram bots, and automation, and
 - **Instagram:** https://instagram.com/ld_y_4
 - **Facebook:** https://facebook.com/DY4II
 - **YouTube:** https://www.youtube.com/@RiyadhAlwah
+- **LinkedIn:** https://www.linkedin.com/in/riyadh-alwah-22b35a457/
 - **WhatsApp:** https://wa.me/967783435247
 
 Riyadh Alwah (رياض علوه) — 𝔸𝕓𝕦 𝔼𝕝𝕚𝕒𝕤 — Yemeni software developer specializing in Python, Telegram bots, AI, and API integration.
