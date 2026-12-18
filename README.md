@@ -17,6 +17,7 @@
 [![Instagram](https://img.shields.io/badge/Instagram-ld__y__4-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/ld_y_4)
 [![Facebook](https://img.shields.io/badge/Facebook-DY4II-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/DY4II)
 [![X](https://img.shields.io/badge/X-@RiyadhAlwah-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/RiyadhAlwah)
+[![TikTok](https://img.shields.io/badge/TikTok-@712767108riqd-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@712767108riqd)
 </div>
 
 ---
@@ -90,6 +91,7 @@ I share Arabic content and projects about AI, Telegram bots, and automation, and
 - **YouTube:** https://www.youtube.com/@RiyadhAlwah
 - **LinkedIn:** https://www.linkedin.com/in/riyadh-alwah-22b35a457/
 - **X:** https://x.com/RiyadhAlwah
+- **TikTok:** https://www.tiktok.com/@712767108riqd
 
 Riyadh Alwah (رياض علوه) — 𝔸𝕓𝕦 𝔼𝕝𝕚𝕒𝕤 — Yemeni software developer specializing in Python, Telegram bots, AI, and API integration.
 
